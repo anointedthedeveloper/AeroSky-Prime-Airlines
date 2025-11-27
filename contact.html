@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AeroSky Prime Airlines ✈️</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">AeroSky Prime</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="flights.html" class="nav-link">Flights</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="booking.html" class="nav-link">Book Now</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="fade-in-up">Get In Touch</h1>
+            <p class="fade-in-up delay-1">We're here to help 24/7</p>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <div class="methods-grid">
+                <div class="method-card hover-lift">
+                    <div class="method-icon">📞</div>
+                    <h3>Call Us</h3>
+                    <p>Speak with our customer service team</p>
+                    <a href="tel:+18005551234" class="contact-link">+1 (800) 555-1234</a>
+                    <span class="availability">Available 24/7</span>
+                </div>
+                <div class="method-card hover-lift">
+                    <div class="method-icon">✉️</div>
+                    <h3>Email Us</h3>
+                    <p>Send us your questions or feedback</p>
+                    <a href="mailto:support@aeroskyprime.com" class="contact-link">support@aeroskyprime.com</a>
+                    <span class="availability">Response within 24 hours</span>
+                </div>
+                <div class="method-card hover-lift">
+                    <div class="method-icon">💬</div>
+                    <h3>Live Chat</h3>
+                    <p>Chat with our support team instantly</p>
+                    <button class="btn btn-accent ripple-effect">Start Chat</button>
+                    <span class="availability">Online now</span>
+                </div>
+                <div class="method-card hover-lift">
+                    <div class="method-icon">📱</div>
+                    <h3>Social Media</h3>
+                    <p>Connect with us on social platforms</p>
+                    <div class="social-links-contact">
+                        <a href="#">📘 Facebook</a>
+                        <a href="#">🐦 Twitter</a>
+                        <a href="#">📷 Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-form-container slide-in-left">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Full Name *</label>
+                                <input type="text" id="contactName" class="form-input" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactPhone">Phone Number</label>
+                                <input type="tel" id="contactPhone" class="form-input" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="contactSubject">Subject *</label>
+                                <select id="contactSubject" class="form-input" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="booking">Booking Inquiry</option>
+                                    <option value="flight">Flight Information</option>
+                                    <option value="baggage">Baggage Issue</option>
+                                    <option value="refund">Refund Request</option>
+                                    <option value="complaint">Complaint</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingRef">Booking Reference (Optional)</label>
+                            <input type="text" id="bookingRef" class="form-input" placeholder="AS123456">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" class="form-input" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span>Send me a copy of this message</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large ripple-effect">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-container slide-in-right">
+                    <h2>Contact Information</h2>
+                    <div class="info-block">
+                        <h4>🏢 Headquarters</h4>
+                        <p>AeroSky Prime Airlines<br>
+                        123 Aviation Boulevard<br>
+                        New York, NY 10001<br>
+                        United States</p>
+                    </div>
+                    <div class="info-block">
+                        <h4>⏰ Customer Service Hours</h4>
+                        <p><strong>Phone Support:</strong> 24/7<br>
+                        <strong>Email Support:</strong> 24/7<br>
+                        <strong>Live Chat:</strong> 24/7<br>
+                        <strong>Office Hours:</strong> Mon-Fri, 9AM-6PM EST</p>
+                    </div>
+                    <div class="info-block">
+                        <h4>🌍 Regional Offices</h4>
+                        <p><strong>Europe:</strong> London, UK<br>
+                        <strong>Asia:</strong> Singapore<br>
+                        <strong>Middle East:</strong> Dubai, UAE<br>
+                        <strong>Oceania:</strong> Sydney, Australia</p>
+                    </div>
+                    <div class="info-block">
+                        <h4>🚨 Emergency Contact</h4>
+                        <p>For urgent flight-related emergencies:<br>
+                        <strong>+1 (800) 555-9999</strong><br>
+                        Available 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h4>How can I change my booking?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can change your booking online through our website by logging into your account and selecting "Manage Booking". Alternatively, contact our customer service team for assistance. Changes made within 24 hours of booking are free.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in delay-1">
+                    <div class="faq-question">
+                        <h4>What is your baggage allowance?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Economy: 1 checked bag (23kg), Premium Economy: 2 bags (23kg each), Business: 2 bags (32kg each), First Class: 3 bags (32kg each). All passengers get 1 carry-on (7kg) and 1 personal item.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in delay-2">
+                    <div class="faq-question">
+                        <h4>How early should I arrive at the airport?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We recommend arriving 3 hours before international flights and 2 hours before domestic flights. Business and First Class passengers can use our fast-track services for quicker processing.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h4>Can I select my seat in advance?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Seat selection is available during booking or anytime before your flight through "Manage Booking". Premium seats with extra legroom are available for an additional fee.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in delay-1">
+                    <div class="faq-question">
+                        <h4>What is your refund policy?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Full refunds are available for cancellations made within 24 hours of booking. After that, refund eligibility depends on your ticket type. Flexible tickets offer full refunds, while standard tickets may incur cancellation fees.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in delay-2">
+                    <div class="faq-question">
+                        <h4>Do you offer special meals?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer vegetarian, vegan, kosher, halal, gluten-free, and other special meal options. Please request your preferred meal at least 48 hours before departure through "Manage Booking" or contact us.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Locations Map -->
+    <section class="locations-section">
+        <div class="container">
+            <h2 class="section-title">Our Global Presence</h2>
+            <div class="locations-grid">
+                <div class="location-card hover-lift">
+                    <div class="location-flag">🇺🇸</div>
+                    <h3>New York</h3>
+                    <p>Headquarters</p>
+                    <p class="location-address">123 Aviation Blvd, NY 10001</p>
+                </div>
+                <div class="location-card hover-lift">
+                    <div class="location-flag">🇬🇧</div>
+                    <h3>London</h3>
+                    <p>European Hub</p>
+                    <p class="location-address">45 Heathrow Way, LHR 2AB</p>
+                </div>
+                <div class="location-card hover-lift">
+                    <div class="location-flag">🇸🇬</div>
+                    <h3>Singapore</h3>
+                    <p>Asian Hub</p>
+                    <p class="location-address">78 Changi Airport Rd</p>
+                </div>
+                <div class="location-card hover-lift">
+                    <div class="location-flag">🇦🇪</div>
+                    <h3>Dubai</h3>
+                    <p>Middle East Hub</p>
+                    <p class="location-address">Dubai International Airport</p>
+                </div>
+                <div class="location-card hover-lift">
+                    <div class="location-flag">🇦🇺</div>
+                    <h3>Sydney</h3>
+                    <p>Oceania Hub</p>
+                    <p class="location-address">Sydney Airport, NSW 2020</p>
+                </div>
+                <div class="location-card hover-lift">
+                    <div class="location-flag">🇯🇵</div>
+                    <h3>Tokyo</h3>
+                    <p>Asian Operations</p>
+                    <p class="location-address">Narita Airport, Chiba</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About AeroSky Prime</h4>
+                    <p>Leading the way in luxury air travel since 2010. Your comfort and safety are our top priorities.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="flights.html">Flight Schedule</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Baggage Info</a></li>
+                        <li><a href="#">Travel Policies</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AeroSky Prime Airlines ✈️. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Flight - AeroSky Prime Airlines ✈️</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">AeroSky Prime</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="flights.html" class="nav-link">Flights</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="booking.html" class="nav-link active">Book Now</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="fade-in-up">Book Your Flight</h1>
+            <p class="fade-in-up delay-1">Your journey to luxury begins here</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-container">
+                <!-- Progress Steps -->
+                <div class="booking-steps">
+                    <div class="step active">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Flight Details</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Passenger Info</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Seat Selection</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-label">Payment</div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="booking-form-wrapper slide-in-bottom">
+                    <form class="booking-form" id="bookingForm">
+                        <!-- Trip Type -->
+                        <div class="form-section">
+                            <h3>Trip Type</h3>
+                            <div class="trip-type-selector">
+                                <label class="radio-card">
+                                    <input type="radio" name="tripType" value="roundtrip" checked>
+                                    <div class="radio-content">
+                                        <span class="radio-icon">🔄</span>
+                                        <span>Round Trip</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="tripType" value="oneway">
+                                    <div class="radio-content">
+                                        <span class="radio-icon">➡️</span>
+                                        <span>One Way</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="tripType" value="multicity">
+                                    <div class="radio-content">
+                                        <span class="radio-icon">🌍</span>
+                                        <span>Multi-City</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Flight Details -->
+                        <div class="form-section">
+                            <h3>Flight Details</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="departure">Departure City</label>
+                                    <div class="input-with-icon">
+                                        <span class="input-icon">🛫</span>
+                                        <input type="text" id="departure" class="form-input" placeholder="Enter city or airport" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="arrival">Arrival City</label>
+                                    <div class="input-with-icon">
+                                        <span class="input-icon">🛬</span>
+                                        <input type="text" id="arrival" class="form-input" placeholder="Enter city or airport" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="departDate">Departure Date</label>
+                                    <div class="input-with-icon">
+                                        <span class="input-icon">📅</span>
+                                        <input type="date" id="departDate" class="form-input" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="returnDate">Return Date</label>
+                                    <div class="input-with-icon">
+                                        <span class="input-icon">📅</span>
+                                        <input type="date" id="returnDate" class="form-input">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Passengers -->
+                        <div class="form-section">
+                            <h3>Passengers</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="adults">Adults (12+ years)</label>
+                                    <div class="number-input">
+                                        <button type="button" class="number-btn minus" data-target="adults">-</button>
+                                        <input type="number" id="adults" class="form-input" value="1" min="1" max="9" readonly>
+                                        <button type="button" class="number-btn plus" data-target="adults">+</button>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="children">Children (2-11 years)</label>
+                                    <div class="number-input">
+                                        <button type="button" class="number-btn minus" data-target="children">-</button>
+                                        <input type="number" id="children" class="form-input" value="0" min="0" max="9" readonly>
+                                        <button type="button" class="number-btn plus" data-target="children">+</button>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="infants">Infants (Under 2)</label>
+                                    <div class="number-input">
+                                        <button type="button" class="number-btn minus" data-target="infants">-</button>
+                                        <input type="number" id="infants" class="form-input" value="0" min="0" max="4" readonly>
+                                        <button type="button" class="number-btn plus" data-target="infants">+</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Class Selection -->
+                        <div class="form-section">
+                            <h3>Travel Class</h3>
+                            <div class="class-selector">
+                                <label class="class-option">
+                                    <input type="radio" name="travelClass" value="economy" checked>
+                                    <div class="class-option-content">
+                                        <span class="class-icon">✈️</span>
+                                        <div>
+                                            <strong>Economy</strong>
+                                            <p>Comfortable & Affordable</p>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="class-option">
+                                    <input type="radio" name="travelClass" value="premium">
+                                    <div class="class-option-content">
+                                        <span class="class-icon">🎯</span>
+                                        <div>
+                                            <strong>Premium Economy</strong>
+                                            <p>Extra Space & Comfort</p>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="class-option">
+                                    <input type="radio" name="travelClass" value="business">
+                                    <div class="class-option-content">
+                                        <span class="class-icon">⭐</span>
+                                        <div>
+                                            <strong>Business Class</strong>
+                                            <p>Premium Experience</p>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="class-option">
+                                    <input type="radio" name="travelClass" value="first">
+                                    <div class="class-option-content">
+                                        <span class="class-icon">💎</span>
+                                        <div>
+                                            <strong>First Class</strong>
+                                            <p>Ultimate Luxury</p>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Passenger Information -->
+                        <div class="form-section">
+                            <h3>Passenger Information</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="firstName">First Name</label>
+                                    <input type="text" id="firstName" class="form-input" placeholder="Enter first name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name</label>
+                                    <input type="text" id="lastName" class="form-input" placeholder="Enter last name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" class="form-input" placeholder="your@email.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" class="form-input" placeholder="+1 (555) 000-0000" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="passport">Passport Number</label>
+                                    <input type="text" id="passport" class="form-input" placeholder="Enter passport number">
+                                </div>
+                                <div class="form-group">
+                                    <label for="nationality">Nationality</label>
+                                    <select id="nationality" class="form-input">
+                                        <option value="">Select nationality</option>
+                                        <option value="us">United States</option>
+                                        <option value="uk">United Kingdom</option>
+                                        <option value="ca">Canada</option>
+                                        <option value="au">Australia</option>
+                                        <option value="de">Germany</option>
+                                        <option value="fr">France</option>
+                                        <option value="jp">Japan</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Special Requests -->
+                        <div class="form-section">
+                            <h3>Special Requests (Optional)</h3>
+                            <div class="special-requests">
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="specialMeal">
+                                    <span class="checkbox-content">
+                                        <span class="checkbox-icon">🍽️</span>
+                                        <span>Special Meal</span>
+                                    </span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="wheelchair">
+                                    <span class="checkbox-content">
+                                        <span class="checkbox-icon">♿</span>
+                                        <span>Wheelchair Assistance</span>
+                                    </span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="extraBaggage">
+                                    <span class="checkbox-content">
+                                        <span class="checkbox-icon">🧳</span>
+                                        <span>Extra Baggage</span>
+                                    </span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="petTravel">
+                                    <span class="checkbox-content">
+                                        <span class="checkbox-icon">🐕</span>
+                                        <span>Pet Travel</span>
+                                    </span>
+                                </label>
+                            </div>
+                            <div class="form-group">
+                                <label for="additionalNotes">Additional Notes</label>
+                                <textarea id="additionalNotes" class="form-input" rows="4" placeholder="Any special requirements or requests..."></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Terms and Submit -->
+                        <div class="form-section">
+                            <label class="checkbox-label">
+                                <input type="checkbox" required>
+                                <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span>Send me promotional offers and updates</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large ripple-effect">Search Flights</button>
+                    </form>
+                </div>
+
+                <!-- Booking Summary -->
+                <div class="booking-summary slide-in-bottom delay-1">
+                    <h3>Booking Summary</h3>
+                    <div class="summary-item">
+                        <span>Trip Type:</span>
+                        <strong>Round Trip</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Passengers:</span>
+                        <strong>1 Adult</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Class:</span>
+                        <strong>Economy</strong>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-item">
+                        <span>Base Fare:</span>
+                        <strong>$399</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Taxes & Fees:</span>
+                        <strong>$89</strong>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-total">
+                        <span>Total:</span>
+                        <strong>$488</strong>
+                    </div>
+                    <div class="summary-note">
+                        <p>💡 Join SkyRewards and earn 1,200 miles on this booking!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Book Direct -->
+    <section class="why-book-direct">
+        <div class="container">
+            <h2 class="section-title">Why Book Direct?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>Find a lower price? We'll match it and give you 10% off</p>
+                </div>
+                <div class="benefit-card fade-in delay-1">
+                    <div class="benefit-icon">🎁</div>
+                    <h3>Exclusive Perks</h3>
+                    <p>Get bonus miles, free upgrades, and special offers</p>
+                </div>
+                <div class="benefit-card fade-in delay-2">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>Flexible Changes</h3>
+                    <p>Free date changes and cancellations up to 24 hours</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Secure Booking</h3>
+                    <p>256-bit encryption and secure payment processing</p>
+                </div>
+                <div class="benefit-card fade-in delay-1">
+                    <div class="benefit-icon">📞</div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer service for your peace of mind</p>
+                </div>
+                <div class="benefit-card fade-in delay-2">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Instant Confirmation</h3>
+                    <p>Get your e-ticket immediately after booking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About AeroSky Prime</h4>
+                    <p>Leading the way in luxury air travel since 2010. Your comfort and safety are our top priorities.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="flights.html">Flight Schedule</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Baggage Info</a></li>
+                        <li><a href="#">Travel Policies</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AeroSky Prime Airlines ✈️. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

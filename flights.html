@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Schedule - AeroSky Prime Airlines ✈️</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">AeroSky Prime</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="flights.html" class="nav-link active">Flights</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="booking.html" class="nav-link">Book Now</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="fade-in-up">Flight Schedule</h1>
+            <p class="fade-in-up delay-1">Explore our extensive network of routes and find your perfect flight</p>
+        </div>
+    </section>
+
+    <!-- Flight Search Filter -->
+    <section class="flight-filter">
+        <div class="container">
+            <div class="filter-card slide-in-bottom">
+                <h2>Search Flights</h2>
+                <form class="filter-form">
+                    <div class="filter-row">
+                        <div class="filter-group">
+                            <label>Route</label>
+                            <select class="form-input">
+                                <option>All Routes</option>
+                                <option>Domestic</option>
+                                <option>International</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Departure City</label>
+                            <input type="text" placeholder="Enter city" class="form-input">
+                        </div>
+                        <div class="filter-group">
+                            <label>Arrival City</label>
+                            <input type="text" placeholder="Enter city" class="form-input">
+                        </div>
+                        <div class="filter-group">
+                            <label>Date</label>
+                            <input type="date" class="form-input">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-accent ripple-effect">Search</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flight Schedule Table -->
+    <section class="flight-schedule">
+        <div class="container">
+            <h2 class="section-title">Today's Departures</h2>
+            <div class="schedule-grid">
+                <div class="flight-card hover-lift">
+                    <div class="flight-header">
+                        <span class="flight-number">AS 1001</span>
+                        <span class="flight-status status-on-time">On Time</span>
+                    </div>
+                    <div class="flight-route">
+                        <div class="route-point">
+                            <h3>New York</h3>
+                            <p class="time">08:00 AM</p>
+                            <p class="airport">JFK</p>
+                        </div>
+                        <div class="route-line">
+                            <span class="plane-icon">✈️</span>
+                        </div>
+                        <div class="route-point">
+                            <h3>London</h3>
+                            <p class="time">08:00 PM</p>
+                            <p class="airport">LHR</p>
+                        </div>
+                    </div>
+                    <div class="flight-details">
+                        <span>Duration: 7h 00m</span>
+                        <span>Aircraft: Boeing 787</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-primary ripple-effect">Book Now</a>
+                </div>
+
+                <div class="flight-card hover-lift">
+                    <div class="flight-header">
+                        <span class="flight-number">AS 2045</span>
+                        <span class="flight-status status-boarding">Boarding</span>
+                    </div>
+                    <div class="flight-route">
+                        <div class="route-point">
+                            <h3>Los Angeles</h3>
+                            <p class="time">10:30 AM</p>
+                            <p class="airport">LAX</p>
+                        </div>
+                        <div class="route-line">
+                            <span class="plane-icon">✈️</span>
+                        </div>
+                        <div class="route-point">
+                            <h3>Tokyo</h3>
+                            <p class="time">03:30 PM +1</p>
+                            <p class="airport">NRT</p>
+                        </div>
+                    </div>
+                    <div class="flight-details">
+                        <span>Duration: 11h 00m</span>
+                        <span>Aircraft: Airbus A350</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-primary ripple-effect">Book Now</a>
+                </div>
+
+                <div class="flight-card hover-lift">
+                    <div class="flight-header">
+                        <span class="flight-number">AS 3078</span>
+                        <span class="flight-status status-on-time">On Time</span>
+                    </div>
+                    <div class="flight-route">
+                        <div class="route-point">
+                            <h3>Dubai</h3>
+                            <p class="time">02:15 PM</p>
+                            <p class="airport">DXB</p>
+                        </div>
+                        <div class="route-line">
+                            <span class="plane-icon">✈️</span>
+                        </div>
+                        <div class="route-point">
+                            <h3>Singapore</h3>
+                            <p class="time">11:45 PM</p>
+                            <p class="airport">SIN</p>
+                        </div>
+                    </div>
+                    <div class="flight-details">
+                        <span>Duration: 7h 30m</span>
+                        <span>Aircraft: Boeing 777</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-primary ripple-effect">Book Now</a>
+                </div>
+
+                <div class="flight-card hover-lift">
+                    <div class="flight-header">
+                        <span class="flight-number">AS 4092</span>
+                        <span class="flight-status status-delayed">Delayed</span>
+                    </div>
+                    <div class="flight-route">
+                        <div class="route-point">
+                            <h3>Paris</h3>
+                            <p class="time">05:00 PM</p>
+                            <p class="airport">CDG</p>
+                        </div>
+                        <div class="route-line">
+                            <span class="plane-icon">✈️</span>
+                        </div>
+                        <div class="route-point">
+                            <h3>Sydney</h3>
+                            <p class="time">01:30 PM +1</p>
+                            <p class="airport">SYD</p>
+                        </div>
+                    </div>
+                    <div class="flight-details">
+                        <span>Duration: 19h 30m</span>
+                        <span>Aircraft: Airbus A380</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-primary ripple-effect">Book Now</a>
+                </div>
+
+                <div class="flight-card hover-lift">
+                    <div class="flight-header">
+                        <span class="flight-number">AS 5123</span>
+                        <span class="flight-status status-on-time">On Time</span>
+                    </div>
+                    <div class="flight-route">
+                        <div class="route-point">
+                            <h3>Miami</h3>
+                            <p class="time">07:45 PM</p>
+                            <p class="airport">MIA</p>
+                        </div>
+                        <div class="route-line">
+                            <span class="plane-icon">✈️</span>
+                        </div>
+                        <div class="route-point">
+                            <h3>Barcelona</h3>
+                            <p class="time">09:15 AM +1</p>
+                            <p class="airport">BCN</p>
+                        </div>
+                    </div>
+                    <div class="flight-details">
+                        <span>Duration: 9h 30m</span>
+                        <span>Aircraft: Boeing 787</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-primary ripple-effect">Book Now</a>
+                </div>
+
+                <div class="flight-card hover-lift">
+                    <div class="flight-header">
+                        <span class="flight-number">AS 6234</span>
+                        <span class="flight-status status-on-time">On Time</span>
+                    </div>
+                    <div class="flight-route">
+                        <div class="route-point">
+                            <h3>Hong Kong</h3>
+                            <p class="time">11:00 PM</p>
+                            <p class="airport">HKG</p>
+                        </div>
+                        <div class="route-line">
+                            <span class="plane-icon">✈️</span>
+                        </div>
+                        <div class="route-point">
+                            <h3>San Francisco</h3>
+                            <p class="time">08:30 PM</p>
+                            <p class="airport">SFO</p>
+                        </div>
+                    </div>
+                    <div class="flight-details">
+                        <span>Duration: 12h 30m</span>
+                        <span>Aircraft: Airbus A350</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-primary ripple-effect">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Information -->
+    <section class="fleet-info">
+        <div class="container">
+            <h2 class="section-title">Our Modern Fleet</h2>
+            <div class="fleet-grid">
+                <div class="fleet-card fade-in">
+                    <div class="fleet-icon">🛩️</div>
+                    <h3>Boeing 787 Dreamliner</h3>
+                    <p>State-of-the-art aircraft with enhanced passenger comfort and fuel efficiency</p>
+                    <ul class="fleet-specs">
+                        <li>Capacity: 242 passengers</li>
+                        <li>Range: 7,635 nautical miles</li>
+                        <li>Speed: Mach 0.85</li>
+                    </ul>
+                </div>
+                <div class="fleet-card fade-in delay-1">
+                    <div class="fleet-icon">✈️</div>
+                    <h3>Airbus A350</h3>
+                    <p>Ultra-modern wide-body aircraft designed for long-haul excellence</p>
+                    <ul class="fleet-specs">
+                        <li>Capacity: 325 passengers</li>
+                        <li>Range: 8,100 nautical miles</li>
+                        <li>Speed: Mach 0.85</li>
+                    </ul>
+                </div>
+                <div class="fleet-card fade-in delay-2">
+                    <div class="fleet-icon">🛫</div>
+                    <h3>Airbus A380</h3>
+                    <p>The world's largest passenger airliner offering unmatched luxury</p>
+                    <ul class="fleet-specs">
+                        <li>Capacity: 525 passengers</li>
+                        <li>Range: 8,000 nautical miles</li>
+                        <li>Speed: Mach 0.85</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-time Updates -->
+    <section class="live-updates">
+        <div class="container">
+            <h2 class="section-title">Live Flight Updates</h2>
+            <div class="updates-card">
+                <div class="update-item slide-in-left">
+                    <span class="update-time">2 min ago</span>
+                    <p>Flight AS 1001 to London is now boarding at Gate 23</p>
+                </div>
+                <div class="update-item slide-in-left delay-1">
+                    <span class="update-time">15 min ago</span>
+                    <p>Flight AS 3078 from Dubai has landed on time</p>
+                </div>
+                <div class="update-item slide-in-left delay-2">
+                    <span class="update-time">28 min ago</span>
+                    <p>Flight AS 4092 to Sydney delayed by 45 minutes due to weather</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About AeroSky Prime</h4>
+                    <p>Leading the way in luxury air travel since 2010. Your comfort and safety are our top priorities.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="flights.html">Flight Schedule</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Baggage Info</a></li>
+                        <li><a href="#">Travel Policies</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AeroSky Prime Airlines ✈️. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
